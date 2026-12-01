@@ -12,8 +12,9 @@ import (
 func (h *HandlerWebHook) NotifyChangesVitals(w http.ResponseWriter, r *http.Request) {
 	var data models.WebHookVitals
 	if err := json.NewDecoder(r.Body).Decode(&data); err != nil {
-		fmt.Println("error de json", err)
+		log.Println("Error al obtener json", err)
 	}
-	log.Println("datawebhook data", data)
+	DataIncident, err := h.service.ServiceNotifyChangesVitals(data.Record.Id_incidencia_vital)
+	fmt.Print(DataIncident, err)
 	w.WriteHeader(200)
 }

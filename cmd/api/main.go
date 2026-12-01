@@ -42,6 +42,5 @@ func main() {
 	if port == "" {
 		port = "8080"
 	}
-
 	http.ListenAndServe(":"+port, r)
 }

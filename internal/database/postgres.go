@@ -12,8 +12,10 @@ import (
 )
 
 func ConnectDB() (*pgxpool.Pool, error) {
+	wd, _ := os.Getwd()
+	fmt.Println("Directorio actual:", wd)
 	// cargue de archivo .env y pase de direccion
-	err := godotenv.Load("../../.env")
+	err := godotenv.Load(".env")
 	if err != nil {
 		log.Println("Error al obtener variables de entorno", err)
 	}
@@ -26,8 +28,7 @@ func ConnectDB() (*pgxpool.Pool, error) {
 		os.Getenv("DB_HOST"),
 		os.Getenv("DB_PORT"),
 		os.Getenv("POSTGRES_DB"),
-	)
-	// Se desactiva configuracion de protocolo avanzado que trae pgxpool para las consultas
+	) // Se desactiva configuracion de protocolo avanzado que trae pgxpool para las consultas
 	// Y se pasa al protocola simple el cual solo envia la consulta y ya
 	config, err := pgxpool.ParseConfig(connectionChain)
 	if err != nil {

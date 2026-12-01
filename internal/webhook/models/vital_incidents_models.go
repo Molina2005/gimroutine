@@ -15,6 +15,20 @@ type VitalIncidents struct {
 	Id_status_incidencia int    `json:"id_status_incidencia"`
 }
 
+type ReturnVitalsIncidents struct {
+	Id_incidencia_vital  int
+	Id_punto_servicio    string
+	Id_usuarios          string
+	Incidencia           int
+	Equipo               string
+	Descripcion          string
+	Oc                   int
+	Pendientes           string
+	Fecha_registro       string
+	Fecha_ejecucion      string
+	Id_status_incidencia string
+}
+
 // Modelo para recibir el evento
 type WebHookVitals struct {
 	Type   string         `json:"type"`
