@@ -1,13 +1,20 @@
 package httpmiddlewares
 
 import (
+	"log"
 	"net/http"
 	"os"
+
+	"github.com/joho/godotenv"
 )
 
 // Funcion para utilizacion de CORS - Manejo de permisos de dominios Backend - Frontend
 func EnableCors(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		err := godotenv.Load(".env")
+		if err != nil {
+			log.Println("Error al obtener variables de entorno", err)
+		}
 		domainLocal := os.Getenv("DOMAIN_LOCAL")
 		domainTesting := os.Getenv("DOMAIN_TESTING")
 		domainProduction := os.Getenv("DOMAIN_PRODUCTION")

@@ -13,7 +13,7 @@ import (
 
 func ConnectDB() (*pgxpool.Pool, error) {
 	// cargue de archivo .env y pase de direccion
-	err := godotenv.Load("../../.env")
+	err := godotenv.Load(".env")
 	if err != nil {
 		log.Println("Error al obtener variables de entorno", err)
 	}
