@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"log"
 	"os"
+	"path/filepath"
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
@@ -12,8 +13,13 @@ import (
 )
 
 func ConnectDB() (*pgxpool.Pool, error) {
+	dir, errGetwd := os.Getwd()
+	if errGetwd != nil {
+		log.Fatal(errGetwd)
+	}
+	envPath := filepath.Join(dir, ".env")
 	// cargue de archivo .env y pase de direccion
-	err := godotenv.Load(".env")
+	err := godotenv.Load(envPath)
 	if err != nil {
 		log.Println("Error al obtener variables de entorno", err)
 	}
