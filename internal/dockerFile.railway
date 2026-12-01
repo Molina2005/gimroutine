@@ -18,6 +18,7 @@ WORKDIR /gimroutine
 
 COPY --from=build /gimroutine/serverbackend .
 
+
 CMD [ "./serverbackend" ]
 
 
