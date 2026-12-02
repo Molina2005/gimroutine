@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MasterGPro | Gestión empresarial</title>
+    <title>Mabtrosoft | Gestión empresarial</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
@@ -12,79 +12,127 @@
     <section id="inicio">
         <div id="container-nav"></div>
     </section>
-    <main>
-        <section>
-            <!-- APARTADO VIDEO REPRESENTATIVO REFERENTE A MABTROSOFT -->
-            <div class="font-sans bg-violet-600 py-6">
-                <h1 class="flex font-black justify-center py-2">CONOCE MAS SOBRE NUESTROS SERVICIOS QUE BRINDAMOS</h1>
-                <label class="flex justify-center-safe" for="">Te invitamos a reproducir el video y poder apreciar toda la informacion correspondiente
-                    a nuestra compañia
-                </label>
-                <div class="flex justify-center flex-row gap-5 m-8">
-                    <a class="px-3" href="">
-                        <img class="w-10" src="../static/assets/icons/boton-de-reproduccion.png" alt="">
-                    </a>
+    <!-- INFORMACION GENERAL -->
+    <section>
+        <div class="mx-auto max-w-7xl px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- INFORMACION PARTE IZQUIERDA -->
+                <div>
+                    <!-- TITULO Y DESCRIPCION -->
+                    <section class="space-y-5">
+                        <h1 class="text-3xl font-bold text-gray-900">
+                            SOFTWARE EMPRESARIAL MABTROSOFT
+                        </h1>
+                        <p class="max-w-xl text-base leading-7 text-gray-600">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Ipsa fuga commodi, recusandae deserunt voluptate eum ab
+                            eius ipsum a explicabo, autem beatae incidunt ut vel aut.
+                            Est doloribus fugiat accusantium.
+                        </p>
+                    </section>
+                    <!-- ICONOS -->
+                    <section class="mt-10">
+                        <div class="grid grid-cols-4 gap-6 max-w-md">
+                            <img class="w-12 h-12 object-contain"
+                                src="../static/assets/icons/alerta.png" alt="Alertas">
+                            <img class="w-12 h-12 object-contain"
+                                src="../static/assets/icons/electrico.png" alt="Electricidad">
+                            <img class="w-12 h-12 object-contain"
+                                src="../static/assets/icons/elevador.png" alt="Elevadores">
+                            <img class="w-12 h-12 object-contain"
+                                src="../static/assets/icons/herramienta.png" alt="Herramientas">
+                        </div>
+                    </section>
+                    <!-- UBICACION Y HORARIO -->
+                    <section class="mt-12 space-y-7">
+                        <div class="flex items-center gap-4">
+                            <img class="w-9 h-9 object-contain"
+                                src="../static/assets/icons/ubicacion.png" alt="Ubicación">
+                            <div class="space-y-1">
+                                <p class="font-semibold text-gray-800">Nuestra ubicación</p>
+                                <p class="text-sm text-gray-600">Calle #103a - 45k - 62</p>
+                                <p class="text-sm text-gray-600">Bogotá - Cundinamarca</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <img class="w-9 h-9 object-contain"
+                                src="../static/assets/icons/reloj.png" alt="Horario">
+
+                            <div class="space-y-1">
+                                <p class="font-semibold text-gray-800">Horario de atención</p>
+                                <p class="text-sm text-gray-600">
+                                    8:00 am - 5:00 pm, lunes a viernes
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- WHATSAPP -->
+                    <section class="mt-10">
+                        <a href="#"
+                            class="inline-flex items-center gap-4 rounded-xl
+                                bg-green-600 px-6 py-4 text-white shadow-md
+                                transition hover:bg-green-700">
+                            <img class="w-8 h-8 object-contain"
+                                src="../static/assets/icons/chat.png" alt="WhatsApp">
+                            <span class="font-semibold">
+                                Comunícate por WhatsApp
+                            </span>
+                        </a>
+                    </section>
+
                 </div>
+            <!-- COLUMNA DERECHA: IMAGEN -->
+            <div class="flex justify-center items-center">
+                <img
+                    src="../static/assets/images/servicioasensores.jpg"
+                    alt="Mabtrosoft"
+                    class="w-full max-w-lg h-auto object-contain"
+                >
+
             </div>
 
-            <!-- CARS REFERENTES A NUESTROS SERVICIOS -->
-            <div class="grid grid-cols-3 sm:grid-cols-4 w-315 m-8 mx-auto gap-7">
-                <div class="flex rounded-2xl flex-col ">
-                    <img class="w-full rounded-2xl size-55 " src="../static/assets/images/servicioasensores.jpg" alt="">
-                    <h3 class="font-black mx-auto py-2">SERVICIO 1</h3>
-                    <label for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
-                        elit. Quidem quis possimus architecto quaerat, 
-                        labore placeat animi cupiditate sequi repellat, 
-                        temporibus cum officiis? Non doloribus, laboriosam 
-                        excepturi beatae natus tempore voluptatem.</label>
-                </div>
-                <div class=" flex rounded-2xl flex-col">
-                    <img class="w-full rounded-2xl size-55 " src="../static/assets/images/serviciosmetales.jpg" alt="">
-                    <h3 class="font-black mx-auto py-2">SERVICIO 2</h3>
-                    <label for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
-                        elit. Quidem quis possimus architecto quaerat, 
-                        labore placeat animi cupiditate sequi repellat, 
-                        temporibus cum officiis? Non doloribus, laboriosam 
-                        excepturi beatae natus tempore voluptatem.</label>
-                </div>
-                <div class=" flex rounded-2xl flex-col">
-                    <img class="w-full rounded-2xl size-55 " src="../static/assets/images/serviciochapas.jpg" alt="">
-                    <h3 class="font-black mx-auto py-2">SERVICIO 3</h3>
-                    <label for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
-                        elit. Quidem quis possimus architecto quaerat, 
-                        labore placeat animi cupiditate sequi repellat, 
-                        temporibus cum officiis? Non doloribus, laboriosam 
-                        excepturi beatae natus tempore voluptatem.</label>
-                </div>
-                <div class=" flex rounded-2xl flex-col">
-                    <img class="w-full rounded-2xl size-55 " src="../static/assets/images/serviciopuertas.jpg" alt="">
-                    <h3 class="font-black mx-auto py-2">SERVICIO 4</h3>
-                    <label for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
-                        elit. Quidem quis possimus architecto quaerat, 
-                        labore placeat animi cupiditate sequi repellat, 
-                        temporibus cum officiis? Non doloribus, laboriosam 
-                        excepturi beatae natus tempore voluptatem.</label>
-                </div>
             </div>
-            <!-- APARTADO UBICACION -->
-            <div class="flex  flex-row items-center">
-                <div class="bg-violet-600 m-35 py-45">
-                    <form action="">
-                        <input class="bg-violet-600" type="text" name="" id="">
-                        <input type="text" name="" id="">
-                        <input type="text" name="" id="">
-                        <input type="text">
-                        <a type="button" href=""></a>
-                    </form>
-                </div>
-                <div class="basis-2/3">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.5242955233953!2d-74.06773492417067!3d4.678535995296515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9ae57e173375%3A0xe8ef565a4dfcf0f5!2sCra.%2049d%2C%20Barrios%20Unidos%2C%20Bogot%C3%A1!5e0!3m2!1ses-419!2sco!4v1795568001189!5m2!1ses-419!2sco" 
-                    width="600" height="450" style="border:0;" allowfullscreen="" 
-                    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </iframe>
-                </div>
-            </div>
-        </section>
+        </div>
+    <!-- CARS REFERENTES A NUESTROS SERVICIOS -->
+    <div class="grid grid-cols-3 sm:grid-cols-4 w-315 m-8 mx-auto gap-7">
+        <div class="flex rounded-2xl flex-col ">
+            <img class="w-full rounded-2xl size-55 " src="../static/assets/images/servicioasensores.jpg" alt="">
+            <h3 class="text-2xl font-bold text-gray-900 py-4">SERVICIO 1</h3>
+            <label class="text-gray-600" for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
+                elit. Quidem quis possimus architecto quaerat, 
+                labore placeat animi cupiditate sequi repellat, 
+                temporibus cum officiis? Non doloribus, laboriosam 
+                excepturi beatae natus tempore voluptatem.</label>
+        </div>
+        <div class=" flex rounded-2xl flex-col">
+            <img class="w-full rounded-2xl size-55" src="../static/assets/images/serviciosmetales.jpg" alt="">
+            <h3 class="text-2xl font-bold text-gray-900 py-4">SERVICIO 2</h3>
+            <label class="text-gray-600" for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
+                elit. Quidem quis possimus architecto quaerat, 
+                labore placeat animi cupiditate sequi repellat, 
+                temporibus cum officiis? Non doloribus, laboriosam 
+                excepturi beatae natus tempore voluptatem.</label>
+        </div>
+        <div class=" flex rounded-2xl flex-col">
+            <img class="w-full rounded-2xl size-55 " src="../static/assets/images/serviciochapas.jpg" alt="">
+            <h3 class="text-2xl font-bold text-gray-900 py-4">SERVICIO 3</h3>
+            <label class="text-gray-600" for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
+                elit. Quidem quis possimus architecto quaerat, 
+                labore placeat animi cupiditate sequi repellat, 
+                temporibus cum officiis? Non doloribus, laboriosam 
+                excepturi beatae natus tempore voluptatem.</label>
+        </div>
+        <div class=" flex rounded-2xl flex-col">
+            <img class="w-full rounded-2xl size-55 " src="../static/assets/images/serviciopuertas.jpg" alt="">
+            <h3 class="text-2xl font-bold text-gray-900 py-4">SERVICIO 4</h3>
+            <label class="text-gray-600" for="">Lorem, ipsum dolor sit amet consectetur adipisicing 
+                elit. Quidem quis possimus architecto quaerat, 
+                labore placeat animi cupiditate sequi repellat, 
+                temporibus cum officiis? Non doloribus, laboriosam 
+                excepturi beatae natus tempore voluptatem.</label>
+        </div>
+    </div>
+    </section>
     <script src="/static/js/cammon/nav.js"></script>
     <script>
         cargarMenu('/nav', 'container-nav');

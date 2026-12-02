@@ -12,13 +12,11 @@ import (
 )
 
 func ConnectDB() (*pgxpool.Pool, error) {
-
 	// cargue de archivo .env y pase de direccion
 	err := godotenv.Load(".env")
 	if err != nil {
 		log.Println("Error al obtener variables de entorno", err)
 	}
-
 	connectionChain := fmt.Sprintf(
 		// Formato que pide supabase para la conexion
 		"postgres://%s:%s@%s:%s/%s?sslmode=require",
